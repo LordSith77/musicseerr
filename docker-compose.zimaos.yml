@@ -1,6 +1,6 @@
 services:
   musicseerr:
-    image: ghcr.io/clarke117/musicseerr:latest
+    image: ghcr.io/lordsith77/musicseerr:latest
     container_name: musicseerr
     restart: unless-stopped
     ports:
